@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview Proiecte</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 2rem;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .card.featured {
+            background: var(--primary);
+            color: white;
+            border: none;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tag {
+            background: var(--accent);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Showcase Proiecte</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="about.html">Despre Mine</a></li>
+            <li><a href="cv.html">CV / Date</a></li>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="chatbot.html">Chatbot</a></li>
+            <li><a href="card.html">Card</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section>
+            <h2>Sumar Activitate</h2>
+            <p>O privire de ansamblu asupra competențelor și proiectelor dezvoltate în cadrul facultății.</p>
+        </section>
+
+        <div class="grid-layout">
+            <div class="card featured">
+                <div class="card-header">
+                    <h3>Sistem Gestiune C++</h3>
+                    <span class="tag">Main</span>
+                </div>
+                <p>O aplicație desktop pentru managementul stocurilor utilizând POO.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>Algoritmi Sortare</h3>
+                    <span class="tag">Laborator</span>
+                </div>
+                <p>Analiza comparativă a complexității timp pentru QuickSort și MergeSort.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>Portofoliu Web</h3>
+                    <span class="tag">HTML/CSS</span>
+                </div>
+                <p>Designul acestui site utilizând metodologii moderne de layout.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>Baze de Date SQL</h3>
+                    <span class="tag">Backend</span>
+                </div>
+                <p>Proiectarea unei scheme de baze de date pentru o bibliotecă.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rotariu Alexandru-Cristian</p>
+    </footer>
+</body>
+</html>

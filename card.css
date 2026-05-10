@@ -1,0 +1,19 @@
+.card-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    gap: 20px;
+    border-left: 8px solid #00d2ff;
+}
+.card-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.card-info h2 { margin: 0; color: #243b55; }
